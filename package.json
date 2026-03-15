@@ -19,7 +19,7 @@
     "setup": "bash scripts/setup.sh"
   },
   "devDependencies": {
-    "turbo": "^2.3.0"
+    "turbo": "^2.8.17"
   },
   "engines": {
     "node": ">=20.0.0"

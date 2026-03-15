@@ -6,8 +6,8 @@ Designed for African markets with PaiementPro payment integration (Orange Money,
 
 ## Tech Stack
 - **Monorepo**: npm workspaces + Turborepo
-- **Backend**: NestJS 11, Prisma 6, PostgreSQL, JWT auth
-- **Frontend**: Next.js 15 (App Router), Tailwind CSS 4, Zustand, TypeScript 5.7
+- **Backend**: NestJS 11.1, Prisma 7.5, PostgreSQL, JWT auth
+- **Frontend**: Next.js 16.1 (App Router), Tailwind CSS 4.2, Zustand 5.0, TypeScript 5.9
 - **Testing**: Jest (backend), Jest + React Testing Library (frontend)
 
 ## Architecture
