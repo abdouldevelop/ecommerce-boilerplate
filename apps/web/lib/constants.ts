@@ -20,3 +20,7 @@ export const ORDER_STATUSES = [
 ] as const;
 
 export const ITEMS_PER_PAGE = 20;
+
+// WhatsApp
+export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '';
+export const WHATSAPP_MESSAGE = process.env.NEXT_PUBLIC_WHATSAPP_MESSAGE || 'Bonjour, j\'ai une question.';
